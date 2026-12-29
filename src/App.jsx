@@ -919,6 +919,12 @@ export default function App() {
       </main>
 
       <footer className="footer">
+        <a className="footer-cta" href="mailto:16alves02@gmail.com" aria-label={pt ? 'Enviar email para 16alves02@gmail.com' : 'Email 16alves02@gmail.com'}>
+          <span>16alves02@gmail.com</span><span aria-hidden="true">↗</span>
+        </a>
+        <p className="footer-giant" aria-label="16ALVES02">
+          {'16ALVES02'.split('').map((letra, i) => <span key={i} aria-hidden="true" style={{ '--i': i }}>{letra}</span>)}
+        </p>
         <a className="wordmark footer-wordmark" href="#top" aria-label="16alves02"><img className="brand-mark" src="/logo-128.png" width={128} height={128} alt="" aria-hidden="true" /><span>16alves02<span className="wordmark-dot">.</span></span></a>
         <div className="socials">
           <a href="https://www.linkedin.com/in/16alves02/" target="_blank" rel="noreferrer" aria-label="LinkedIn"><LinkedInIcon /><span>LinkedIn</span></a>

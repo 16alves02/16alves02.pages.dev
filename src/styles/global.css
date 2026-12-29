@@ -311,3 +311,12 @@ button:active, .primary-link:active, .secondary-link:active { transform: transla
 @media (prefers-reduced-motion: reduce) {
   button:active, .primary-link:active, .secondary-link:active { transform: none; }
 }
+
+/* Footer com presença: email como CTA principal e nome gigante */
+.footer-cta { flex-basis: 100%; display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 44px; padding-block: 14px; border-block: 1px solid var(--signal); color: var(--signal); font: 800 clamp(24px, 5vw, 44px)/1.05 var(--sans); letter-spacing: -0.02em; text-decoration: none; overflow-wrap: anywhere; }
+.footer-cta:hover, .footer-cta:focus-visible { text-decoration: underline; text-underline-offset: 0.18em; }
+.footer-giant { flex-basis: 100%; margin: 12px 0 4px; text-align: center; white-space: nowrap; font: 900 clamp(42px, 12.5vw, 168px)/0.92 var(--sans); letter-spacing: -0.03em; color: var(--text); }
+.footer-giant span { display: inline-block; transition: transform 0.35s ease, color 0.35s ease; transition-delay: calc(var(--i, 0) * 28ms); }
+.footer-giant:hover span:nth-child(odd) { transform: translateY(-0.07em) rotate(-4deg); color: var(--signal); }
+.footer-giant:hover span:nth-child(even) { transform: translateY(0.07em) rotate(4deg); }
+@media (prefers-reduced-motion: reduce) { .footer-giant span { transition: none; } .footer-giant:hover span { transform: none; } }
