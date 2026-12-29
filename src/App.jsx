@@ -925,7 +925,7 @@ export default function App() {
         <p className="footer-giant" aria-label="16ALVES02">
           {'16ALVES02'.split('').map((letra, i) => <span key={i} aria-hidden="true" style={{ '--i': i }}>{letra}</span>)}
         </p>
-        <a className="wordmark footer-wordmark" href="#top" aria-label="16alves02"><img className="brand-mark" src="/logo-128.png" width={128} height={128} alt="" aria-hidden="true" /><span>16alves02<span className="wordmark-dot">.</span></span></a>
+        <a className="wordmark footer-wordmark" href="#top" aria-label="16alves02"><img className="brand-mark" src="/logo-128.png" width={128} height={128} alt="" aria-hidden="true" /></a>
         <div className="socials">
           <a href="https://www.linkedin.com/in/16alves02/" target="_blank" rel="noreferrer" aria-label="LinkedIn"><LinkedInIcon /><span>LinkedIn</span></a>
           <a href="https://github.com/16alves02" target="_blank" rel="noreferrer" aria-label={pt ? 'GitHub pessoal' : 'Personal GitHub'}><GitHubIcon /><span>{pt ? 'GitHub pessoal' : 'Personal GitHub'}</span></a>
