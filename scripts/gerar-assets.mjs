@@ -23,6 +23,15 @@ const assets = [
   ['assets-b64/temporizador-estudo-en.png.b64', 'public/screenshots/temporizador-estudo-en.png'],
   ['assets-b64/todo-app.png.b64', 'public/screenshots/todo-app.png'],
   ['assets-b64/todo-app-en.png.b64', 'public/screenshots/todo-app-en.png'],
+  ['assets-b64/travelgo-home.webp.b64', 'public/images/travelgo/home.webp'],
+  ['assets-b64/travelgo-home-800.webp.b64', 'public/images/travelgo/home-800.webp'],
+  ['assets-b64/travelgo-home-640.webp.b64', 'public/images/travelgo/home-640.webp'],
+  ['assets-b64/travelgo-loja.webp.b64', 'public/images/travelgo/loja.webp'],
+  ['assets-b64/travelgo-loja-800.webp.b64', 'public/images/travelgo/loja-800.webp'],
+  ['assets-b64/travelgo-loja-640.webp.b64', 'public/images/travelgo/loja-640.webp'],
+  ['assets-b64/travelgo-admin.webp.b64', 'public/images/travelgo/admin.webp'],
+  ['assets-b64/travelgo-admin-800.webp.b64', 'public/images/travelgo/admin-800.webp'],
+  ['assets-b64/travelgo-admin-640.webp.b64', 'public/images/travelgo/admin-640.webp'],
 ];
 
 for (const [src, dest] of assets) {

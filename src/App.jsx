@@ -210,6 +210,20 @@ const moreProjects = [
     href: 'https://raw-16alves02.vercel.app', hrefLabelEn: 'Web demo', hrefLabelPt: 'Demo web'
   },
   {
+    name: 'TravelGo!', group: 'web', year: '2023 · 2026', caseStudy: 'travelgo',
+    typeEn: 'FINAL SCHOOL PROJECT · TRAVEL PACKAGES', typePt: 'PROVA DE APTIDÃO PROFISSIONAL · PACOTES DE VIAGEM',
+    descriptionEn: 'My 2023 final school project (Prova de Aptidão Profissional): a travel-packages website in PHP and MySQL with login and registration, a packages shop, search with filters, cart, orders, favourites, profile, reviews, contact messages and an admin panel. The original source code was lost, so in December 2026 I remade it faithfully from the original report and presentation, keeping my own logo, texts and packages, and adding the future work the report had promised: responsive design, advanced filters, favourites and a user profile. The public demo runs on ephemeral storage, so demo data resets, and checkout creates a pending order without real payments.',
+    descriptionPt: 'A minha Prova de Aptidão Profissional de 2023: um site de pacotes de viagem em PHP e MySQL com login e registo, loja de pacotes, pesquisa com filtros, carrinho, pedidos, favoritos, perfil, avaliações, mensagens de contacto e painel de administração. O código-fonte original perdeu-se, por isso em dezembro de 2026 refiz o projeto fielmente a partir do relatório e da apresentação originais, mantendo o meu logótipo, os meus textos e os meus pacotes, e acrescentando o trabalho futuro que o relatório prometia: design responsivo, filtros avançados, favoritos e perfil de utilizador. A demo pública usa armazenamento efémero, por isso os dados da demo são repostos, e o checkout cria um pedido pendente sem pagamentos reais.',
+    stack: ['PHP', 'MySQL', 'HTML', 'CSS', 'JavaScript'],
+    statusEn: 'Live demo · open source', statusPt: 'Demo pública · código aberto',
+    image: '/images/travelgo/home.webp', imageWidth: 1200, imageHeight: 620,
+    imageSrcSet: '/images/travelgo/home-640.webp 640w, /images/travelgo/home-800.webp 800w, /images/travelgo/home.webp 1200w',
+    imageSizes: '(max-width: 720px) 92vw, 260px',
+    imageAltEn: 'TravelGo homepage screenshot', imageAltPt: 'Captura da página inicial do TravelGo',
+    href: 'https://travelgo-16alves02.vercel.app', hrefLabelEn: 'Live demo', hrefLabelPt: 'Demo pública',
+    source: 'https://github.com/16alves02/travelgo'
+  },
+  {
     name: 'Two of Hearts', group: 'design', year: '2026',
     typeEn: 'ACADEMIC · VECTOR ILLUSTRATION', typePt: 'ACADÉMICO · ILUSTRAÇÃO VETORIAL',
     descriptionEn: 'A vector playing-card illustration inspired by the Minho love handkerchiefs, developed in Affinity and based on Portuguese folk-art motifs.',

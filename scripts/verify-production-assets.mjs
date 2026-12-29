@@ -73,7 +73,7 @@ assert.match(html, /Software Development Student &amp; Full-Stack Developer/, 'P
 assert.match(html, /"jobTitle": "Software Development Student"/, 'Structured data jobTitle must match the approved positioning');
 assert.match(html, /680-hour curricular internship starting February 2027/, 'Homepage must state internship availability');
 assert.doesNotMatch(html, /—/, 'Homepage must not contain em dashes (hyphens only)');
-assert.doesNotMatch(html, /admin/i, 'Homepage must not reference the removed admin area');
+assert.doesNotMatch(html, /href="\/admin\b/i, 'Homepage must not link to the removed admin area');
 
 const robots = readFileSync(resolve(root, 'robots.txt'), 'utf8');
 assert.match(robots, /^User-agent:\s*\*/m, 'robots.txt must declare a user-agent');
@@ -84,7 +84,7 @@ assert.match(sitemap, /^<\?xml version="1\.0" encoding="UTF-8"\?>/, 'Sitemap mus
 assert.match(sitemap, /xmlns="http:\/\/www\.sitemaps\.org\/schemas\/sitemap\/0\.9"/, 'Sitemap must use the standard namespace');
 const urls = [...sitemap.matchAll(/<loc>(https:\/\/[^<]+)<\/loc>/g)].map((match) => match[1]);
 assert.ok(urls.length >= 1, 'Sitemap must contain at least one URL');
-for (const page of ['projects/saborgest', 'projects/mrdr', 'projects/hoop', 'projects/raw', 'projects/basket-hub']) {
+for (const page of ['projects/saborgest', 'projects/mrdr', 'projects/hoop', 'projects/raw', 'projects/basket-hub', 'projects/travelgo']) {
   assert.ok(urls.includes(`https://16alves02.pages.dev/${page}`), `Sitemap is missing case study: ${page}`);
 }
 
