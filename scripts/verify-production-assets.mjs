@@ -51,7 +51,8 @@ assert.match(html, /rel="icon"/i, 'Homepage must declare a favicon');
 assert.match(html, /property="og:title"/i, 'Homepage must declare an Open Graph title');
 assert.match(html, /property="og:locale" content="en_GB"/i, 'Homepage Open Graph locale must match its English default');
 assert.match(html, /property="og:description"/i, 'Homepage must declare an Open Graph description');
-assert.match(html, /name="twitter:card" content="summary"/i, 'Twitter card must use a text-only summary');
+assert.match(html, /name="twitter:card" content="summary_large_image"/i, 'Twitter card must use the large image summary');
+assert.match(html, /name="twitter:image"/i, 'Twitter card must declare an image');
 assert.match(html, /rel="preload" as="image" href="\/portrait-960-51c50c6f\.webp"/i, 'Hero portrait must be preloaded');
 
 const title = html.match(/<title>([^<]+)<\/title>/i)?.[1] ?? '';
