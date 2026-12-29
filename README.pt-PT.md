@@ -3,7 +3,7 @@
 # Leonardo Alves - Estudante de Desenvolvimento de Software | Web, Mobile e Backend
 
 [![Site ao vivo](https://img.shields.io/badge/live-16alves02.pages.dev-FF6B00?style=flat-square)](https://16alves02.pages.dev)
-[![Build](https://img.shields.io/github/actions/workflow/status/16alves02/16alves02.com/ci.yml?branch=main&style=flat-square&label=build)](https://github.com/16alves02/16alves02.com/actions)
+[![Build](https://img.shields.io/github/actions/workflow/status/16alves02/16alves02.pages.dev/ci.yml?branch=main&style=flat-square&label=build)](https://github.com/16alves02/16alves02.pages.dev/actions)
 
 Portefólio bilingue de Leonardo Alves, estudante de Desenvolvimento de Software na Escola Superior Aveiro Norte, Universidade de Aveiro, com projetos Web, mobile e backend.
 
@@ -34,14 +34,13 @@ Tecnologias e ferramentas utilizadas nos projetos apresentados:
 ## Projetos selecionados
 
 - **SaborGest** - Sistema académico de gestão para pequenos negócios de restauração, composto por painel web em PHP, API REST, MySQL/MariaDB e quiosque Android em Kotlin. Inclui gestão de colaboradores, horários, assiduidade e stock. Em desenvolvimento; não está preparado para produção. O repositório de origem é privado.
-- **RAW.** - Jogo social de cartas em seis idiomas, com 200 cartas publicadas por idioma em produção. Existe uma aplicação web PWA pública; o código-fonte é privado.
-- **MRDR.** - Jogo original de dedução criminal baseado em provas, suspeitos, álibis, cronologias e pistas relacionadas. Existe um preview Web público ativo e o Capacitor 9.2.0 está na branch master (merge a 2026-12-19, testado pelo Leonardo); a distribuição Android assinada e a validação iOS continuam pendentes.
+- **RAW.** - Jogo social de cartas com baralhos temáticos em seis idiomas. Existe uma aplicação web PWA pública; o código-fonte é privado.
+- **MRDR.** - Jogo original de dedução criminal com 20 casos pelos distritos portugueses e regiões autónomas, baseado em provas, suspeitos, álibis, cronologias e pistas relacionadas. Existe um preview Web público ativo; a distribuição Android assinada e a validação iOS continuam pendentes.
 - **HOOP** - Projeto académico de frontend para uma loja de basquetebol, desenvolvido em React e TypeScript. Inclui descoberta de produtos, pesquisa, filtros, favoritos, carrinho e checkout simulado. Não processa compras reais.
-- **CUTTING CREW** - Proposta de demonstração de website para uma barbearia em Cucujães, desenvolvida em React, TypeScript e Vite. É uma proposta não adotada pelo negócio, não é website de cliente nem website oficial publicado. Ver [protótipo de demonstração](https://cutting-crew-16alves02-demo.vercel.app).
 - **Basket Hub** - Projeto académico de grupo para gestão de basquetebol, abrangendo equipas, jogadores, jogos, eventos, inscrições, recintos, organizadores, patrocinadores, classificações e estatísticas. Desenvolvido com Kotlin, Ktor, Thymeleaf, Exposed e H2. Não inclui autenticação/autorização de rotas, utiliza CORS permissivo (anyHost()) e tem testes automatizados limitados; não está preparado para produção e não é trabalho individual.
 - **Tocadiscos Editora** - Aplicação académica de linha de comandos, desenvolvida em equipa, para gerir o catálogo de uma editora musical fictícia, com pesquisa, cálculo de royalties, relatórios financeiros, reprodução de áudio e histórico reversível de alterações.
 
-O restante trabalho académico e pessoal inclui Two of Hearts, Todo App e ArraySorting.
+Projetos públicos mais pequenos com demos ativas: [Painel Meteo](https://painel-meteo-16alves02.vercel.app) ([código](https://github.com/16alves02/painel-meteo)), [Conversor de Moeda](https://conversor-moeda-16alves02.vercel.app) ([código](https://github.com/16alves02/conversor-moeda)), [Gerador de Palavras-Passe](https://gerador-palavras-passe-16alves02.vercel.app) ([código](https://github.com/16alves02/gerador-palavras-passe)), [Temporizador de Estudo](https://temporizador-estudo-16alves02.vercel.app) ([código](https://github.com/16alves02/temporizador-estudo)) e [Todo App](https://todo-app-16alves02.vercel.app) ([código](https://github.com/16alves02/todo-app)). O restante trabalho académico e pessoal inclui Two of Hearts e ArraySorting.
 
 As descrições distinguem projetos individuais, trabalhos de grupo, projetos académicos, protótipos, demonstrações públicas e software ainda não preparado para produção.
 

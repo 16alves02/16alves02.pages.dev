@@ -185,13 +185,13 @@ const featuredProjects = [
     index: '03', name: 'MRDR.', group: 'games', year: '2026', caseStudy: 'mrdr',
     typeEn: 'DEDUCTION GAME', typePt: 'JOGO DE DEDUÇÃO',
     categoryEn: 'Game', categoryPt: 'Jogo',
-    descriptionEn: 'An original crime-deduction game built with React, TypeScript, Vite and Capacitor, centred on evidence, suspects, alibis, timelines and connected clues. Cases are procedurally generated and accepted only after unique-solution validation in the engine, with a campaign, a deterministic daily challenge, achievements and local progress. A public web preview is live; the source code is private, there is no signed Android release or Play Store submission yet, and the iOS build has not been validated.',
-    descriptionPt: 'Jogo original de dedução criminal construído com React, TypeScript, Vite e Capacitor, centrado em provas, suspeitos, álibis, cronologias e pistas interligadas. Os casos são gerados proceduralmente e aceites apenas após validação de solução única no motor, com campanha, desafio diário determinístico, conquistas e progressão local. Existe um preview Web público ativo; o código-fonte é privado, ainda não existe versão Android assinada nem submissão à Play Store, e o build iOS não foi validado.',
+    descriptionEn: 'An original crime-deduction game built with React, TypeScript, Vite and Capacitor, centred on evidence, suspects, alibis, timelines and connected clues. It has 20 cases across the Portuguese districts and autonomous regions, with achievements and local progress. A public web preview is live; the source code is private, there is no signed Android release or Play Store submission yet, and the iOS build has not been validated.',
+    descriptionPt: 'Jogo original de dedução criminal construído com React, TypeScript, Vite e Capacitor, centrado em provas, suspeitos, álibis, cronologias e pistas interligadas. Tem 20 casos pelos distritos portugueses e regiões autónomas, com conquistas e progressão local. Existe um preview Web público ativo; o código-fonte é privado, ainda não existe versão Android assinada nem submissão à Play Store, e o build iOS não foi validado.',
     stack: ['React', 'TypeScript', 'Vite', 'Capacitor'],
     statusEn: 'Web preview live · native release pending', statusPt: 'Preview Web ativo · lançamento nativo pendente',
     image: '/mrdr-cover.svg', imageWidth: 1200, imageHeight: 630,
     imageAltEn: 'MRDR game cover artwork', imageAltPt: 'Arte de capa do jogo MRDR.',
-    href: 'https://mrdr-theta.vercel.app', hrefLabelEn: 'Web preview', hrefLabelPt: 'Preview web'
+    href: 'https://mrdr-16alves02.vercel.app', hrefLabelEn: 'Web preview', hrefLabelPt: 'Preview web'
   }
 ];
 
@@ -199,8 +199,8 @@ const moreProjects = [
   {
     name: 'RAW.', group: 'games', year: '2026', caseStudy: 'raw',
     typeEn: 'SOCIAL GAME', typePt: 'JOGO SOCIAL',
-    descriptionEn: 'A card-based social game with 27 themed decks, favourites and local sessions, available as a public web demo and on itch.io, with private source code. Its interface and content are localised in six languages (English, European Portuguese, Spanish, French, German and Italian). The Impostor deck has 200 published cards live; a 500-card catalogue programme with 300 additional cards under editorial review is in preparation and not yet published. Supported by an automated test suite (293 tests) covering language settings, deck selection and session continuity. It is a PWA whose offline behaviour is still being validated across devices, with native preparation through Capacitor.',
-    descriptionPt: 'Jogo social de cartas com 27 baralhos temáticos, favoritos e sessões locais, disponível em demo Web pública e no itch.io, com código-fonte privado. A interface e o conteúdo estão localizados em seis idiomas (inglês, português europeu, espanhol, francês, alemão e italiano). O baralho The Impostor tem 200 cartas publicadas ativas; um programa de catálogo de 500 cartas, com 300 cartas adicionais em revisão editorial, está em preparação e ainda não foi publicado. Suportado por uma suite de testes automatizados (293 testes) sobre definições de idioma, seleção de baralhos e continuidade de sessão. É uma PWA cujo comportamento offline ainda está a ser validado em diferentes dispositivos, com preparação nativa através de Capacitor.',
+    descriptionEn: 'A card-based social game with themed decks, favourites and local sessions, available as a public web demo and on itch.io, with private source code. Its interface and content are localised in six languages (English, European Portuguese, Spanish, French, German and Italian), supported by an automated test suite covering language settings, deck selection and session continuity. It is a PWA whose offline behaviour is still being validated across devices, with native preparation through Capacitor.',
+    descriptionPt: 'Jogo social de cartas com baralhos temáticos, favoritos e sessões locais, disponível em demo Web pública e no itch.io, com código-fonte privado. A interface e o conteúdo estão localizados em seis idiomas (inglês, português europeu, espanhol, francês, alemão e italiano), com uma suite de testes automatizados sobre definições de idioma, seleção de baralhos e continuidade de sessão. É uma PWA cujo comportamento offline ainda está a ser validado em diferentes dispositivos, com preparação nativa através de Capacitor.',
     stack: ['React', 'JavaScript', 'Vite', 'Tailwind CSS', 'PWA', 'Capacitor'],
     statusEn: 'Public demo · private source', statusPt: 'Demo pública · código privado',
     image: '/images/raw/home.webp', imageWidth: 1200, imageHeight: 550,
@@ -276,8 +276,8 @@ const approachBlocks = [
     titleEn: 'Logic that can be checked', titlePt: 'Lógica verificável',
     textEn: 'Where correctness matters, I build validation into the product itself instead of relying on manual review.',
     textPt: 'Onde a correção importa, integro a validação no próprio produto em vez de depender de revisão manual.',
-    evidenceEn: 'MRDR. generates cases procedurally and accepts a case only after the engine validates a unique surviving culprit; the generator, daily challenge and achievements are implemented in code and covered by the project test suite.',
-    evidencePt: 'O MRDR. gera casos proceduralmente e aceita um caso apenas depois de o motor validar um único culpado sobrevivente; o gerador, o desafio diário e as conquistas estão implementados no código e cobertos pela suite de testes do projeto.'
+    evidenceEn: 'MRDR. has 20 cases across the Portuguese districts and autonomous regions, each built around evidence, suspects and alibis that have to agree with each other.',
+    evidencePt: 'O MRDR. tem 20 casos pelos distritos portugueses e regiões autónomas, cada um construído à volta de provas, suspeitos e álibis que têm de concordar entre si.'
   },
   {
     titleEn: 'Process discipline', titlePt: 'Disciplina de processo',
@@ -290,8 +290,8 @@ const approachBlocks = [
     titleEn: 'Design with intent', titlePt: 'Design com intenção',
     textEn: 'Visual design serves comprehension: hierarchy, contrast and consistent systems across screens.',
     textPt: 'O design visual serve a compreensão: hierarquia, contraste e sistemas consistentes entre ecrãs.',
-    evidenceEn: 'RAW. keeps a consistent card system across 27 themed decks, with its interface and content localised in six languages and a 293-test automated suite covering language settings, deck selection and session continuity. The Impostor has 200 published cards live; 300 further cards are under editorial review in a 500-card catalogue programme, not yet published.',
-    evidencePt: 'O RAW. mantém um sistema de cartas consistente em 27 baralhos temáticos, com a interface e o conteúdo localizados em seis idiomas e uma suite de 293 testes automatizados sobre definições de idioma, seleção de baralhos e continuidade de sessão. O The Impostor tem 200 cartas publicadas ativas; 300 cartas adicionais estão em revisão editorial num programa de catálogo de 500 cartas, ainda não publicado.'
+    evidenceEn: 'RAW. keeps a consistent card system across its themed decks, with interface and content localised in six languages and an automated test suite covering language settings, deck selection and session continuity.',
+    evidencePt: 'O RAW. mantém um sistema de cartas consistente nos seus baralhos temáticos, com interface e conteúdo localizados em seis idiomas e uma suite de testes automatizados sobre definições de idioma, seleção de baralhos e continuidade de sessão.'
   }
 ];
 

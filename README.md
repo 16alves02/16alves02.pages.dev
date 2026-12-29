@@ -3,7 +3,7 @@
 # Leonardo Alves - Software Development Student | Web, Mobile & Backend
 
 [![Live site](https://img.shields.io/badge/live-16alves02.pages.dev-FF6B00?style=flat-square)](https://16alves02.pages.dev)
-[![Build](https://img.shields.io/github/actions/workflow/status/16alves02/16alves02.com/ci.yml?branch=main&style=flat-square&label=build)](https://github.com/16alves02/16alves02.com/actions)
+[![Build](https://img.shields.io/github/actions/workflow/status/16alves02/16alves02.pages.dev/ci.yml?branch=main&style=flat-square&label=build)](https://github.com/16alves02/16alves02.pages.dev/actions)
 
 A bilingual portfolio for Leonardo Alves, a Software Development student at Escola Superior Aveiro Norte, University of Aveiro, presenting web, mobile and backend projects.
 
@@ -34,14 +34,13 @@ The technologies listed here are used across different projects and at different
 ## Selected projects
 
 - **SaborGest** - Academic management system for small food businesses, combining a PHP web panel, REST API, relational database and Kotlin Android kiosk. Covers employee and shift management, attendance and stock workflows. In development; not production-ready. **Source code is private.** See the [case study](https://16alves02.pages.dev/projects/saborgest.html).
-- **RAW.** - Card-based social game in six languages, with 200 published cards per language in production. A web PWA is available; source code is private.
-- **MRDR.** - Original crime-deduction game with procedural cases, evidence, suspects, timelines and connected clues. A public web preview is available and Capacitor 9.2.0 is on master (merged 2026-12-19 and tested by Leonardo); signed Android distribution and iOS validation remain pending.
+- **RAW.** - Card-based social game with themed decks in six languages. A web PWA is available; source code is private.
+- **MRDR.** - Original crime-deduction game with 20 cases across the Portuguese districts and autonomous regions, built around evidence, suspects, timelines and connected clues. A public web preview is available; signed Android distribution and iOS validation remain pending.
 - **HOOP** - Academic basketball-store frontend built with React and TypeScript. Includes product discovery, search, filters, favourites, cart and simulated checkout. It does not process real purchases.
-- **CUTTING CREW** - Demonstration website proposal for a barbershop in Cucujães, built with React, TypeScript and Vite. It is a proposal that has not been adopted by the business, not a client website or an official published website. See the [demo prototype](https://cutting-crew-16alves02-demo.vercel.app).
 - **Basket Hub** - Academic group project for basketball management, covering teams, players, games, events, registrations, venues, organisers, sponsors, standings and statistics. Built with Kotlin, Ktor, Thymeleaf, Exposed and H2. It is group coursework, not individual-only work, and is not production-ready.
 - **Tocadiscos Editora** - Academic team CLI application for managing a fictional music publisher catalogue, with search, royalty calculations, financial reports, audio playback and reversible change history.
 
-Additional academic and personal work includes Two of Hearts, Todo App and ArraySorting.
+Smaller public projects with live demos: [Painel Meteo](https://painel-meteo-16alves02.vercel.app) ([source](https://github.com/16alves02/painel-meteo)), [Conversor de Moeda](https://conversor-moeda-16alves02.vercel.app) ([source](https://github.com/16alves02/conversor-moeda)), [Gerador de Palavras-Passe](https://gerador-palavras-passe-16alves02.vercel.app) ([source](https://github.com/16alves02/gerador-palavras-passe)), [Temporizador de Estudo](https://temporizador-estudo-16alves02.vercel.app) ([source](https://github.com/16alves02/temporizador-estudo)) and [Todo App](https://todo-app-16alves02.vercel.app) ([source](https://github.com/16alves02/todo-app)). Additional academic and personal work includes Two of Hearts and ArraySorting.
 
 Project descriptions distinguish individual work, group coursework, prototypes, live demos and software that is not ready for production.
 
